@@ -1,0 +1,146 @@
+/* Modern, minimal, glassmorphic style */
+body {
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+  min-height: 100vh;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #f3f4f6;
+  margin: 0;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(34, 40, 49, 0.85);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  padding: 2.5rem 2rem;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+a {
+  color: #7fbcff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #ffb86c;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #7fbcff 0%, #ffb86c 100%);
+  color: #232526;
+  border: none;
+  border-radius: 12px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(127,188,255,0.12);
+  transition: background 0.2s, color 0.2s;
+}
+.btn-primary:hover {
+  background: linear-gradient(90deg, #ffb86c 0%, #7fbcff 100%);
+  color: #232526;
+}
+
+.card {
+  background: rgba(255,255,255,0.06);
+  border-radius: 18px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.input {
+  background: rgba(255,255,255,0.12);
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  color: #f3f4f6;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  outline: none;
+  transition: background 0.2s;
+}
+.input:focus {
+  background: rgba(127,188,255,0.18);
+}
+
+.glass {
+  background: rgba(255,255,255,0.08);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.10);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #7fbcff 0%, #ffb86c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+/* Global styles for a modern, dark-themed wallet app */
+#root {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  min-height: 100vh;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 1rem;
+  text-align: left;
+  max-width: none;
+  margin: 0;
+}
+
+.logo {
+  height: 4em;
+  padding: 1em;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+  filter: brightness(0) invert(1) drop-shadow(0 0 1em #ffffff);
+}
+
+@keyframes logo-pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo {
+    animation: logo-pulse 2s infinite;
+  }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 2em;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  margin: 1rem 0;
+}
+
+.read-the-docs {
+  color: #b0b0b0;
+  font-style: italic;
+}
+
+/* Additional global styles for better contrast */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
